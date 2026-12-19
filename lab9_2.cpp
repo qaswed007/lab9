@@ -4,6 +4,13 @@
 using namespace std;
 
 //[Missing Code 1] Write definition of the function findGrade() here.
+char findGrade(double n){
+	if(n<=45)return 'F';
+	if(n<=60)return 'D';
+	if(n<=75)return 'C';
+	if(n<=90)return 'B';
+	return 'A';
+}
 
 int main(){
 	//Input the number of students
@@ -17,8 +24,10 @@ int main(){
 	while(i < N){
 		cout << "Name of student " << i+1 << ": ";
 		cin.ignore();
+		getline(cin,name[i]);
 		//[Missing Code 2] Get name of the i-th students that may include whitespace.
 		cout << "Score of student " << i+1 << ": ";
+		cin >> score[i];
 		//[Missing Code 3] Get score of the i-th students.
 		i++;
 	}
